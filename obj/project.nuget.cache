@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wsHr8aOCK7I=",
+  "success": true,
+  "projectFilePath": "D:\\Work\\Asp.Net Core\\GroceryApp.API\\GroceryApp.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ALMEEZAN\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\ALMEEZAN\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
